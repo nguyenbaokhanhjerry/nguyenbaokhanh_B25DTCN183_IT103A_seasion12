@@ -1,0 +1,74 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9ff;
+}
+
+.hoiDap {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.tieuDe {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.nhan {
+  background: #eef2ff;
+  color: #6366f1;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.tieuDe h1 {
+  margin: 15px 0;
+}
+
+.tieuDe p {
+  color: #666;
+}
+
+.danhSach {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mucHoi {
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.cauHoi {
+  background: #6366f1;
+  color: white;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cauTraLoi {
+  padding: 14px;
+  color: #333;
+  background: #fff;
+}
+
+@media (max-width: 600px) {
+  .cauHoi {
+    font-size: 14px;
+  }
+
+  .cauTraLoi {
+    font-size: 14px;
+  }
+}

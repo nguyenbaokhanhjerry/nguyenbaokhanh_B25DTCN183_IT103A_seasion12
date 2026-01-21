@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+  color: #333;
+}
+
+header {
+  background: #0d6efd;
+  color: white;
+  padding: 16px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.dauTrang {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.timKiem {
+  flex: 1;
+}
+
+.timKiem input {
+  width: 100%;
+  padding: 6px 10px;
+  border: none;
+  border-radius: 50px;
+  opacity: 40%;
+}
+
+.menuDesktop a {
+  color: white;
+  margin-left: 16px;
+  text-decoration: none;
+}
+
+.nutMenu {
+  display: none;
+  font-size: 24px;
+}
+
+.noiDungChinh {
+  margin-left: 240px;
+  padding: 100px 24px 24px;
+}
+
+.chaoMung {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.thanhTienDo {
+  width: 160px;
+  height: 8px;
+  background: #ddd;
+  border-radius: 4px;
+}
+
+.tienDo {
+  width: 68%;
+  height: 100%;
+  background: #0d6efd;
+}
+
+.tieuDe {
+  margin: 20px 0;
+  color: #0d6efd;
+}
+
+.danhSach {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.the {
+  width: 32%;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.the img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.noiDungThe {
+  padding: 12px;
+}
+
+.nut {
+  display: block;
+  background: #0d6efd;
+  color: white;
+  text-align: center;
+  padding: 8px;
+  text-decoration: none;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+@media (max-width: 1024px) {
+  .the {
+    width: 48%;
+  }
+
+  .noiDungChinh {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .nutMenu {
+    display: block;
+  }
+
+  .menuDesktop,
+  .timKiem,
+  .thanhBen {
+    display: none;
+  }
+
+  .chaoMung {
+    flex-direction: column;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .the {
+    width: 100%;
+  }
+}

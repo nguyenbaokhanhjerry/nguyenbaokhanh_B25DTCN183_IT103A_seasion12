@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.chanTrang {
+  background: #0f172a;
+  color: #cbd5f5;
+  padding: 60px 20px 0;
+}
+
+.khungFooter {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  gap: 40px;
+}
+
+.cotFooter {
+  font-size: 14px;
+}
+
+.logoFooter {
+  font-size: 20px;
+  font-weight: 700;
+  color: #818cf8;
+  margin-bottom: 12px;
+}
+
+.moTaFooter {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.mangXaHoi a {
+  margin-right: 10px;
+  font-size: 18px;
+  text-decoration: none;
+}
+
+.tieuDeCot {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+.cotFooter ul {
+  list-style: none;
+}
+
+.cotFooter ul li {
+  margin-bottom: 10px;
+}
+
+.cotFooter a {
+  color: #cbd5f5;
+  text-decoration: none;
+}
+
+.cotFooter a:hover {
+  color: #818cf8;
+}
+
+.lienHe li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.chanDuoi {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding: 20px 0;
+  border-top: 1px solid #1e293b;
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+@media (max-width: 992px) {
+  .khungFooter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .khungFooter {
+    display: flex;
+    gap: 30px;
+  }
+
+  .chanTrang {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}
